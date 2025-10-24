@@ -1,0 +1,14 @@
+node_modules/
+*.pyc
+__pycache__/
+venv/
+.venv/
+env/
+dist/
+build/
+.env
+.env.local
+*.db
+videos.json
+.DS_Store
+*.log
