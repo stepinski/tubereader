@@ -1,0 +1,14 @@
+{
+  "name": "tubereader-selector",
+  "version": "0.1.0",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --debug"
+  },
+  "main": "src/main.ts",
+  "devDependencies": {
+    "electron": "^latest",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "tubereader",
+  "version": "0.1.0",
+  "description": "Defend your attention. Read YouTube distraction-free.",
+  "private": true,
+  "workspaces": [
+    "packages/api",
+    "packages/extension",
+    "packages/selector",
+    "packages/builder"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "build": "npm run build --workspaces"
+  },
+  "keywords": ["youtube", "epub", "chrome-extension", "local-first"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourname/tubereader.git"
+  }
+}
